@@ -1,0 +1,19 @@
+# dispatch-desk-knowledge-bot
+
+> Typed Python service for shipment event retrieval, proof-of-delivery checks, and exception answers.
+
+## What this repository proves
+
+User outcome: Indexes shipment events, checks delivery evidence, and answers dispatch questions from reranked context.
+Use case: logistics knowledge bot
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: embeddings, vector.collection.create, vector.upsert, vector.query, ai.rerank, ai_compat.chat
+Runnable entry points: see README.md
+Verification sources: `tests/test_exception_decision.py`, `tests/test_gateway_errors.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
